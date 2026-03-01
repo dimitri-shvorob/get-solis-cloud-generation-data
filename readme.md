@@ -1,0 +1,1 @@
+Get selected generation data from Solis Cloud API.
